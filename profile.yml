@@ -1,0 +1,31 @@
+name: Bin Xu
+intro: >-
+  I’m a master’s student in the MAIR program at [**CUHK-Shenzhen**](https://www.cuhk.edu.cn/en),
+  advised by [**Wangbo Zhao**](https://wangbo-zhao.github.io/) and [**Pengfei Zhou**](https://lancezpf.github.io/).
+research: >-
+  I work on **efficient AI**, with a focus on efficient attention mechanisms, speculative decoding,
+  and low-bit training. My long-term goal is to advance the frontier of intelligence per unit of compute.
+links:
+  Academic homepage: https://xubin04.github.io/
+  Google Scholar: https://scholar.google.com/citations?user=UDiUIGwAAAAJ&hl=en
+  Email: mailto:binxu@link.cuhk.edu.cn
+
+work:
+  - name: AB-Attention
+    url: https://github.com/InfRec-Cardinal/AB-Attention
+    info: First author · arXiv 2026
+    description: Accurate block attention for accelerating video diffusion transformers.
+    links:
+      Paper: https://arxiv.org/abs/2610.39663
+      Project: https://infrec-cardinal.github.io/AB-Attention/
+  - name: IMTS-Tokenizer
+    url: https://neurips.cc/virtual/2026/poster/154661
+    info: First author · NeurIPS 2026
+    description: Time-aware tokenization for irregular multivariate time series forecasting.
+    links:
+      OpenReview: https://openreview.net/forum?id=ByB7qk2CMI
+  - name: Efficient AI · arXiv Daily
+    url: https://xubin04.github.io/efficient-ai-arxiv-daily/
+    description: A daily selection of papers on efficient language models and visual generation.
+    links:
+      Code: https://github.com/xubin04/efficient-ai-arxiv-daily

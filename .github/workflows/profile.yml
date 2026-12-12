@@ -1,0 +1,31 @@
+name: Update profile
+on:
+  push:
+    branches: [main]
+    paths:
+      - profile.yml
+      - generate.rb
+      - .github/workflows/profile.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate and publish README
+        run: |
+          ruby generate.rb
+          git add README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile from profile.yml'
+          git push origin HEAD:main
